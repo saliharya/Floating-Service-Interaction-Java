@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">FloatingServiceInteraction</string>
+    <string name="click_me">Click Me!</string>
+    <string name="no_message">No Message</string>
+    <string name="button_clicked">Button Clicked</string>
+    <string name="a">A</string>
+    <string name="b">B</string>
+    <string name="c">C</string>
+    <string name="d">D</string>
+    <string name="send_string_from_service">Kirim string dari service</string>
+</resources>
