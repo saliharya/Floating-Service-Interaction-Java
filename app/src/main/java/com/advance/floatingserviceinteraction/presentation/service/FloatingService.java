@@ -53,7 +53,7 @@ public class FloatingService extends Service {
         int layoutFlag;
 
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            layoutFlag = WindowManager.LayoutParams.TYPE_ACCESSIBILITY_OVERLAY;
+            layoutFlag = WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY;
         } else {
             layoutFlag = WindowManager.LayoutParams.TYPE_PHONE;
         }
@@ -81,7 +81,7 @@ public class FloatingService extends Service {
                 }
         );
 
-        btnA.setOnClickListener(v -> {
+        btnB.setOnClickListener(v -> {
                     if (callback != null) callback.onRequestCloseActivity();
                 }
         );
