@@ -19,8 +19,8 @@
         android:id="@+id/btnB"
         android:layout_width="56dp"
         android:layout_height="56dp"
+        android:layout_marginStart="6dp"
         android:text="@string/b"
-        app:layout_constraintMarginStart="6dp"
         app:layout_constraintStart_toEndOf="@id/btnA"
         app:layout_constraintTop_toTopOf="parent" />
 
@@ -28,8 +28,8 @@
         android:id="@+id/btnC"
         android:layout_width="56dp"
         android:layout_height="56dp"
+        android:layout_marginTop="6dp"
         android:text="@string/c"
-        app:layout_constraintMarginTop="6dp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/btnA" />
 
@@ -37,8 +37,8 @@
         android:id="@+id/btnD"
         android:layout_width="56dp"
         android:layout_height="56dp"
+        android:layout_marginStart="6dp"
         android:text="@string/d"
-        app:layout_constraintMarginStart="6dp"
         app:layout_constraintStart_toEndOf="@id/btnC"
         app:layout_constraintTop_toBottomOf="@id/btnB" />
 
